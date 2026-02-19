@@ -1,0 +1,13 @@
+.category-btn {
+  width: fit-content;
+  margin-left: 5px;
+  margin-top: 5px;
+  transition: 0.3s ease;
+}
+
+/* Hover: red → white */
+.category-btn:hover {
+  background-color: white !important;
+  color: red !important;
+  border: 1px solid red;
+}
